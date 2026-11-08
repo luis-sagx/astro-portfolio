@@ -4,10 +4,11 @@
 User requested an audit and two updated CV versions, Spanish and simple A2–B1 English, for the supplied Associate Developer posting; then instructed to continue using available evidence.
 
 ## Scope and constraints
-Create my_cv_es.tex and my_cv_en.tex; preserve original my_cv.tex and website. Use portfolio evidence for Pinprexat (June–October 2026), confidentiality-safe summaries, relevant projects and course credentials. Software Evolutivo start month conflicts: use year only. Do not invent Java tasks, TDD, pair programming, results, graduation date or availability. Preserve declared English level; requested writing level is not an assessment.
+Create my_cv_es.tex and my_cv_en.tex; preserve original my_cv.tex and website. User correction: Software Evolutivo 18 March–2 June 2026 (https://softwareevolutivo.com.ec/); Pinprexat 3 June–2 October 2026 (https://pinprexat.com/). Display month/year ranges. Apply Harvard-inspired sober layout with photo explicitly requested, more breathing room, three projects and three certifications. Keep confidential summaries and supported claims; simple English. Do not invent Java tasks, TDD, pair programming, results, graduation date or availability.
 
 ## Tasks
 - [x] CV-1: Create both localized CVs and a separate Spanish audit with source locators and pending facts. Route: delegated direct; trigger: multiple non-trivial documents and preparation reads. Check semantic parity, LaTeX syntax, links against recorded data, and whitespace. Commit the coherent bilingual work unit.
+- [ ] CV-2: Apply user layout and content corrections in both CVs and audit. Route: delegated direct, multiple non-trivial documents. Use photo, readable typography/spacing, Harvard-inspired hierarchy, company links, corrected months, Lotengo as third project and exactly three courses. Check static syntax and parity; attempt compilation only if compiler available. Commit corrected work unit. Forecast about 150 changed lines; accumulated forecast below 400.
 
 ## Checks and delivery
 TDD off: document-only work; project has no test suite. Runner: none. Functional check: compile with XeLaTeX if available; otherwise explicitly report unavailable PDF/render verification and perform static checks. No website build needed because website is unchanged.

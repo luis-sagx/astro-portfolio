@@ -1,67 +1,68 @@
-\documentclass[10pt,letterpaper]{article}
-\usepackage[margin=0.72in,top=0.55in,bottom=0.55in]{geometry}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.7in,top=0.55in,bottom=0.55in]{geometry}
 \usepackage{fontspec}
 \usepackage[english]{babel}
-\usepackage{xcolor,hyperref,enumitem}
+\usepackage{hyperref,enumitem,graphicx}
 \setmainfont{EB Garamond}
-\definecolor{navy}{RGB}{25,42,76}
-\hypersetup{colorlinks=true,urlcolor=navy,pdftitle={Luis Sagnay - CV},pdfauthor={Luis Sagnay}}
+\hypersetup{hidelinks,pdftitle={Luis Sagnay - CV},pdfauthor={Luis Sagnay}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{2pt}
-\setlist[itemize]{leftmargin=14pt,itemsep=1pt,topsep=3pt,parsep=0pt}
-\newcommand{\sectiontitle}[1]{\vspace{6pt}{\color{navy}\large\bfseries #1}\par\vspace{1pt}\hrule\vspace{4pt}}
+\setlength{\parskip}{1pt}
+\setlist[itemize]{leftmargin=14pt,itemsep=2pt,topsep=3pt,parsep=0pt}
+\newcommand{\sectiontitle}[1]{\par\vspace{6pt}{\bfseries\MakeUppercase{#1}}\par\vspace{2pt}\hrule height 0.4pt\vspace{4pt}}
 \begin{document}
-{\color{navy}\fontsize{23}{25}\selectfont\bfseries LUIS SAGNAY}\par
+\begin{minipage}[c]{0.82\textwidth}
+{\fontsize{23}{25}\selectfont\bfseries LUIS SAGNAY}\par
 Quito, Ecuador \textbullet\ +593 983172773 \textbullet\ \href{mailto:sagxluis@gmail.com}{sagxluis@gmail.com}\par
 \href{https://www.luis-sagx.xyz}{Portfolio} \textbullet\
 \href{https://github.com/luis-sagx}{GitHub: luis-sagx} \textbullet\
 \href{https://www.linkedin.com/in/luis-sagnay-030b8b361/}{LinkedIn}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.14\textwidth}
+\raggedleft\includegraphics[width=1.65cm,height=2.1cm,keepaspectratio]{foto.png}
+\end{minipage}
 
-\sectiontitle{Profile}
-Software Engineering student with internship experience in web development and automation. I have worked on web portals, backend services and a mobile app. I have also built personal projects with React and Next.js. I am looking for a junior developer role.
+\sectiontitle{Education}
+\textbf{Universidad de las Fuerzas Armadas ESPE}\hfill Nov. 2022 -- Present\par
+Software Engineering | Sangolquí, Ecuador
 
 \sectiontitle{Experience}
-\textbf{Software Development Intern | Pinprexat}\hfill Jun. -- Oct. 2026
+\textbf{\href{https://pinprexat.com/}{Pinprexat}}\hfill June -- October 2026\par
+Software Development Intern
 \begin{itemize}
-\item I automated the collection of public procurement information and added an assistant to answer questions about the documents for each process.
-\item I improved the admin and client portals, backend and mobile app of a laboratory's internal system.
+\item Automated the collection of public procurement information and added an assistant to answer questions about the documents.
+\item Improved the admin and client portals, backend and mobile app for a laboratory.
 \end{itemize}
 \textit{Technologies: React, Next.js, NestJS, Expo Go, n8n, PostgreSQL and Python.}
 
 \vspace{4pt}
-\textbf{Software Development Intern | Software Evolutivo}\hfill 2026
+\textbf{\href{https://softwareevolutivo.com.ec/}{Software Evolutivo}}\hfill March -- June 2026\par
+Software Development Intern
 \begin{itemize}
-\item I helped develop and maintain web applications and supported integration and deployment tasks.
+\item Helped develop and maintain web applications and supported integration and deployment tasks.
 \end{itemize}
 \textit{Technologies: Astro, Spring Boot, React, GitLab and PostgreSQL.}
 
 \sectiontitle{Selected projects}
-\textbf{\href{https://github.com/luis-sagx/parrahub}{ParrasHub}} | Real-time chat
-\begin{itemize}
-\item I built a chat with WebSockets. Administrators create rooms with PIN access, and users join with a nickname.
-\end{itemize}
-\textit{React, NestJS, Nginx, MongoDB, PostgreSQL and Redis.}
+\textbf{\href{https://github.com/luis-sagx/parrahub}{ParrasHub}} | React, NestJS and Redis\par
+Built a chat with WebSockets. Administrators create rooms with PIN access.
 
 \vspace{4pt}
-\textbf{\href{https://github.com/luis-sagx/sureno-next}{Sureño}} | Online drinks store
-\begin{itemize}
-\item I built a catalog and shopping cart with prices for retail orders and wholesale orders in boxes of 12 items.
-\end{itemize}
-\textit{Next.js, Supabase and Tailwind CSS.}
+\textbf{\href{https://github.com/luis-sagx/sureno-next}{Sureño}} | Next.js and Supabase\par
+Built a catalog and shopping cart for retail orders and wholesale orders in boxes of 12 items.
+
+\vspace{4pt}
+\textbf{\href{https://github.com/luis-sagx/lotengo}{Lotengo}} | Expo and React Native\par
+Built an English vocabulary app with levels, questions and spaced repetition.
 
 \sectiontitle{Technical skills}
 \textbf{Languages:} Java, TypeScript, JavaScript, Python and C\#.\par
 \textbf{Development:} Spring Boot, React, Next.js, NestJS, Angular and Node.js.\par
 \textbf{Data and tools:} PostgreSQL, MySQL, MongoDB, Git, GitLab, Docker, Linux and Postman.
 
-\sectiontitle{Education}
-\textbf{Universidad de las Fuerzas Armadas ESPE}\hfill Nov. 2022 -- Present\par
-Software Engineering | Sangolquí, Ecuador
-
 \sectiontitle{Relevant courses and certificates}
-\href{https://www.udemy.com/certificate/UC-6a0ef27e-5215-4287-9bf7-3634f09c1a0e/}{React and TypeScript} | Udemy\hfill Dec. 2025\par
 \href{https://www.credly.com/badges/c627c2f0-6a1c-44af-a1fa-de4fc49d1e6f/public_url}{Python Fundamentals 1 and 2} | Cisco Networking Academy\hfill Feb. 2026\par
+\href{https://www.udemy.com/certificate/UC-6a0ef27e-5215-4287-9bf7-3634f09c1a0e/}{React and TypeScript} | Udemy\hfill Dec. 2025\par
 \href{https://freecodecamp.org/certification/luis-sagx/foundational-c-sharp-with-microsoft}{Foundational C\# with Microsoft} | freeCodeCamp / Microsoft\hfill May 2025
 
 \sectiontitle{Languages}
