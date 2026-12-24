@@ -19,25 +19,25 @@ export type SkillCategoryId =
   | 'frontend'
   | 'backend'
   | 'databases'
-  | 'tools'
+  | 'tools';
 
 export interface Skill {
-  name: string
-  proficiency?: 'beginner' | 'intermediate' | 'advanced' | 'expert'
-  yearsOfExperience?: number
+  name: string;
+  proficiency?: 'beginner' | 'intermediate' | 'advanced' | 'expert';
+  yearsOfExperience?: number;
 }
 
 export interface SkillCategoryMetadata {
-  id: SkillCategoryId
-  icon: string
-  skills: Skill[]
+  id: SkillCategoryId;
+  icon: string;
+  skills: Skill[];
 }
 
 export interface SkillCategoryContent {
-  title: string
+  title: string;
 }
 
-export type SkillCategory = SkillCategoryMetadata & SkillCategoryContent
+export type SkillCategory = SkillCategoryMetadata & SkillCategoryContent;
 
 /* -------------------------------------------------------------------------- */
 /* Projects                                                                   */
@@ -48,69 +48,67 @@ export type ProjectId =
   | 'chiroless'
   | 'parrashub'
   | 'lotengo'
-  | 'pockly'
+  | 'pockly';
 
 export interface ProjectMetadata {
-  id: ProjectId
+  id: ProjectId;
   /** Product name, identical across locales. */
-  title: string
-  images: string[]
-  technologies: string[]
-  link: string
-  githubUrl?: string
-  liveUrl?: string
+  title: string;
+  images: string[];
+  technologies: string[];
+  link: string;
+  githubUrl?: string;
+  liveUrl?: string;
 }
 
 export interface ProjectContent {
-  description: string
-  highlights?: string[]
+  description: string;
+  highlights?: string[];
 }
 
-export type Project = ProjectMetadata & ProjectContent
+export type Project = ProjectMetadata & ProjectContent;
 
 /* -------------------------------------------------------------------------- */
 /* Experience                                                                 */
 /* -------------------------------------------------------------------------- */
 
-export type ExperienceId =
-  | 'pinprexat-intern'
-  | 'software-evolutivo'
+export type ExperienceId = 'pinprexat-intern' | 'software-evolutivo';
 
 export interface ExperienceMetadata {
-  id: ExperienceId
-  company: string
-  companyUrl?: string
-  technologies: string[]
+  id: ExperienceId;
+  company: string;
+  companyUrl?: string;
+  technologies: string[];
 }
 
 export interface ExperienceContent {
-  role: string
-  period: string
-  status?: string
-  summary: string
-  bullets: string[]
+  role: string;
+  period: string;
+  status?: string;
+  summary: string;
+  bullets: string[];
 }
 
-export type Experience = ExperienceMetadata & ExperienceContent
+export type Experience = ExperienceMetadata & ExperienceContent;
 
 /* -------------------------------------------------------------------------- */
 /* Education                                                                  */
 /* -------------------------------------------------------------------------- */
 
-export type EducationId = 'espe'
+export type EducationId = 'espe';
 
 export interface EducationMetadata {
-  id: EducationId
-  level: 'primary' | 'secondary' | 'higher' | 'certification'
-  institution: string
+  id: EducationId;
+  level: 'primary' | 'secondary' | 'higher' | 'certification';
+  institution: string;
 }
 
 export interface EducationContent {
-  period: string
-  degree?: string
+  period: string;
+  degree?: string;
 }
 
-export type Education = EducationMetadata & EducationContent
+export type Education = EducationMetadata & EducationContent;
 
 /* -------------------------------------------------------------------------- */
 /* Courses                                                                    */
@@ -118,7 +116,6 @@ export type Education = EducationMetadata & EducationContent
 
 export type CourseId =
   | 'cryptography-course'
-  | 'education-ai-era'
   | 'cybersecurity-comptia-security'
   | 'ai-fundamentals'
   | 'python-fundamentals-1-2'
@@ -128,66 +125,66 @@ export type CourseId =
   | 'foundational-csharp'
   | 'intermediate-docker'
   | 'aws-concepts'
-  | 'rag-langchain'
+  | 'rag-langchain';
 
 export interface CourseMetadata {
-  id: CourseId
-  provider: string
-  date?: string
-  certificateUrl?: string
-  icon?: string
+  id: CourseId;
+  provider: string;
+  date?: string;
+  certificateUrl?: string;
+  icon?: string;
 }
 
 export interface CourseContent {
-  title: string
+  title: string;
 }
 
-export type Course = CourseMetadata & CourseContent
+export type Course = CourseMetadata & CourseContent;
 
 /* -------------------------------------------------------------------------- */
 /* Languages                                                                  */
 /* -------------------------------------------------------------------------- */
 
-export type LanguageId = 'spanish' | 'english'
+export type LanguageId = 'spanish' | 'english';
 
 export interface LanguageMetadata {
-  id: LanguageId
+  id: LanguageId;
 }
 
 export interface LanguageContent {
-  name: string
-  proficiency: string
+  name: string;
+  proficiency: string;
 }
 
-export type Language = LanguageMetadata & LanguageContent
+export type Language = LanguageMetadata & LanguageContent;
 
 /* -------------------------------------------------------------------------- */
 /* Contact                                                                    */
 /* -------------------------------------------------------------------------- */
 
-export type SocialLinkId = 'linkedin' | 'github'
+export type SocialLinkId = 'linkedin' | 'github';
 
 export interface SocialLinkMetadata {
-  id: SocialLinkId
-  platform: string
-  url: string
-  icon: string
+  id: SocialLinkId;
+  platform: string;
+  url: string;
+  icon: string;
 }
 
 export interface SocialLinkContent {
-  ariaLabel: string
+  ariaLabel: string;
 }
 
-export type SocialLink = SocialLinkMetadata & SocialLinkContent
+export type SocialLink = SocialLinkMetadata & SocialLinkContent;
 
 export interface ContactInfoMetadata {
-  email: string
-  phone: string
-  location: string
+  email: string;
+  phone: string;
+  location: string;
 }
 
 export interface ContactInfo extends ContactInfoMetadata {
-  socialLinks: SocialLink[]
+  socialLinks: SocialLink[];
 }
 
 /* -------------------------------------------------------------------------- */
@@ -195,19 +192,19 @@ export interface ContactInfo extends ContactInfoMetadata {
 /* -------------------------------------------------------------------------- */
 
 export interface PersonalInfoMetadata {
-  firstname: string
-  lastname: string
+  firstname: string;
+  lastname: string;
   /** Tech keywords rendered as-is in every locale. */
-  interests: string[]
-  imageUrl: string
-  resumeUrl?: string
+  interests: string[];
+  imageUrl: string;
+  resumeUrl?: string;
 }
 
 export interface PersonalInfoContent {
-  profession: string
-  status: string
-  proofLine: string
-  bio: string[]
+  profession: string;
+  status: string;
+  proofLine: string;
+  bio: string[];
 }
 
-export type PersonalInfo = PersonalInfoMetadata & PersonalInfoContent
+export type PersonalInfo = PersonalInfoMetadata & PersonalInfoContent;

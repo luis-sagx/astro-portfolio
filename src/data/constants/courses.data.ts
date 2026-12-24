@@ -1,20 +1,33 @@
-import type { CourseMetadata } from '../models/portfolio.model'
+import type { CourseMetadata } from '../models/portfolio.model';
 
 export const COURSES: CourseMetadata[] = [
+  {
+    id: 'intermediate-docker',
+    provider: 'DataCamp',
+    date: '08-2026',
+    certificateUrl:
+      'https://www.datacamp.com/completed/statement-of-accomplishment/course/93231ef51f7c805a97b438018cda29e358f4273a?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa',
+  },
+  {
+    id: 'aws-concepts',
+    provider: 'DataCamp',
+    date: '08-2026',
+    certificateUrl:
+      'https://www.datacamp.com/completed/statement-of-accomplishment/course/c8f0524d5b1fc798425b4d9e8caa0e3da54f411b?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa',
+  },
+  {
+    id: 'rag-langchain',
+    provider: 'DataCamp',
+    date: '08-2026',
+    certificateUrl:
+      'https://www.datacamp.com/completed/statement-of-accomplishment/course/cb8936745acc6a6c535bd861637679d703b691fe?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa',
+  },
   {
     id: 'cryptography-course',
     provider: 'Udemy',
     date: '06-2026',
     certificateUrl:
       'https://www.udemy.com/certificate/UC-c3a5e5b9-c747-45d6-a41d-b74118da60fe/',
-    icon: 'udemy',
-  },
-  {
-    id: 'education-ai-era',
-    provider: 'Udemy',
-    date: '06-2026',
-    certificateUrl:
-      'https://www.udemy.com/certificate/UC-30fc2ad6-9ed1-40ba-a0ea-1059484926df/',
     icon: 'udemy',
   },
   {
@@ -73,22 +86,4 @@ export const COURSES: CourseMetadata[] = [
       'https://freecodecamp.org/certification/luis-sagx/foundational-c-sharp-with-microsoft',
     icon: 'freecodecamp',
   },
-  {
-    id: 'intermediate-docker',
-    provider: 'DataCamp',
-    certificateUrl:
-      'https://www.datacamp.com/courses/intermediate-docker?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=coursedetailpage',
-  },
-  {
-    id: 'aws-concepts',
-    provider: 'DataCamp',
-    certificateUrl:
-      'https://www.datacamp.com/courses/aws-concepts?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=coursedetailpage',
-  },
-  {
-    id: 'rag-langchain',
-    provider: 'DataCamp',
-    certificateUrl:
-      'https://www.datacamp.com/completed/statement-of-accomplishment/course/cb8936745acc6a6c535bd861637679d703b691fe?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa',
-  },
-]
+];
